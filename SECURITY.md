@@ -4,12 +4,7 @@
 
 Please **do not** report security vulnerabilities through public GitHub issues.
 
-Instead, report them privately via one of the following channels:
-
-- **GitHub private vulnerability reporting**: use the
-  ["Report a vulnerability"](https://github.com/walnuthq/cairovm.codes-server/security/advisories/new)
-  form on this repository.
-- **Email**: hi@walnut.dev
+Instead, report them by email to [security@swmansion.com](mailto:security@swmansion.com).
 
 Please include as much of the following as you can:
 
